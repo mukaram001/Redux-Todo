@@ -1,0 +1,28 @@
+.listText {
+  color: black;
+  font-size: 18px;
+}
+.crossBtn {
+  background-color: transparent;
+  border: 0;
+  color: red;
+}
+.addBtn {
+  border: 1px solid blueviolet;
+  border-radius: 30px;
+  padding: 10px 15px;
+  color: blueviolet;
+}
+.BtnTodo:hover {
+  background-color: bisque;
+}
+.BtnRandom:hover {
+  background-color: bisque;
+}
+.inpMain {
+  border: 1px solid gray;
+  border-radius: 5px;
+  padding: 10px 5px;
+  font-size: 14px;
+  width: 50%;
+}
